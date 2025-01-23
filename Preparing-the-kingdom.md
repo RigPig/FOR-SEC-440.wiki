@@ -54,3 +54,8 @@ In order for a mans kingdom to be taken, he must have one first 😈
 Command 1 installs sysmon with the config file, command 2 verifies the install
 
 4. Check that logs are being collected in > Event Viewer > Applications and Services Logs > Microsoft > Windows > Sysmon/Operational
+
+I just pinged google.com via cmd, and we can see that sysmon collected it. Sysmon is up and running via the config file on our client victim VM. Now to get it running on the 5 windows server VMs
+![image](https://github.com/user-attachments/assets/edc23535-82d1-4ee8-b6f7-d8f01c4d784b)
+
+
