@@ -63,5 +63,9 @@ I just pinged google.com via cmd, and we can see that sysmon collected it. Sysmo
 
 ![image](https://github.com/user-attachments/assets/45f523e6-fbbb-40ef-82f2-713b02f97e0b)
 
+Some CURL and WGET magic to get the sysmon exec and the config file:
+![image](https://github.com/user-attachments/assets/e733e5d4-c871-4173-a8d0-8c1ea9ab6042)
+
+
 
 
