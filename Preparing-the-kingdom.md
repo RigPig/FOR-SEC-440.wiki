@@ -44,3 +44,13 @@ In order for a mans kingdom to be taken, he must have one first 😈
 ***
 # Install Sysmon and Configure Logging
 
+- All of the windows server boxes have no internet access so I will be attempting to download sysmon and the config file to the Win11 client VM and copying it to all the other windows boxes.
+
+1. sysmon executable downloaded from https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon.
+2. Download sysmon config file https://raw.githubusercontent.com/olafhartong/sysmon-modular/master/sysmonconfig.xml\
+3. Run powershell as admin, change to directory of sysmon download
+![image](https://github.com/user-attachments/assets/476816d4-30f0-4f07-917c-d0deb856c023)
+
+Command 1 installs sysmon with the config file, command 2 verifies the install
+
+4. Check that logs are being collected in > Event Viewer > Applications and Services Logs > Microsoft > Windows > Sysmon/Operational
