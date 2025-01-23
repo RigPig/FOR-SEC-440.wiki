@@ -34,11 +34,7 @@ Domain controllers to monitor and centralize their endpoints with Sysmon & Veloc
 "domain" : "sevenkingdoms.local"
 ![image](https://github.com/user-attachments/assets/eaa20d12-d34a-4af3-b615-b7e1df6863ae)
 
-
-
-
-
-
+## essos.local
 
 ### DC03
 ![image](https://github.com/user-attachments/assets/000c03b7-d300-4022-a74b-a697557d275f)
