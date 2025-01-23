@@ -100,8 +100,7 @@ to go on the Xubuntu VM as server
 
 Velociraptor interactive prompts
 
-![image](https://github.com/user-attachments/assets/7373f75d-7796-4c99-9603-7a9283d4a638)
-
+![image](https://github.com/user-attachments/assets/342d1174-220b-476e-ade3-dca486cdde17)
 
 
 
