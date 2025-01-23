@@ -98,6 +98,8 @@ to go on the Xubuntu VM as server
 `chmod +x velociraptor-xyz-linux-amd64`
 `sudo ./velociraptor-xyz-linux-amd64 config generate -i`
 
+Velociraptor interactive prompts
+![image](https://github.com/user-attachments/assets/6b6bdc7f-3425-455e-8b40-226c1b3377a5)
 
 
 
