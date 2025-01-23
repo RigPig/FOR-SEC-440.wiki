@@ -38,11 +38,11 @@ Domain controllers to monitor and centralize their endpoints with Sysmon & Veloc
 
 ![{C1109963-A2E8-46F1-8BB5-32C0ED1AACA7}](https://github.com/user-attachments/assets/2ee93712-928f-44ea-9a4f-4de87a27a3aa)
 
-### DC03
+- DC03
 ![image](https://github.com/user-attachments/assets/000c03b7-d300-4022-a74b-a697557d275f)
 "domain" : "essos.local"
 
-### SRV-03
+- SRV-03
 ![image](https://github.com/user-attachments/assets/fec40d1f-4968-4f03-8a87-3482976d627a)
 "domain" : "essos.local"
 
