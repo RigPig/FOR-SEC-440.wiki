@@ -41,3 +41,6 @@ In order for a mans kingdom to be taken, he must have one first 😈
 - remote management and installation of Zeek and Velociraptor
 ![image](https://github.com/user-attachments/assets/0b96abab-2953-4b3e-b08a-61a70625a0ee)
 
+***
+# Install Sysmon and Configure Logging
+
