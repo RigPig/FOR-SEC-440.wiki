@@ -6,6 +6,10 @@ In order for a mans kingdom to be taken, he must have one first 😈
 
 ## GOAD 5 VMs 
 - Windows servers
+
+###  DC01
+"domain" : "sevenkingdoms.local"
+
 ## Windows 11 Client victim
 - Will be the main victim PC when simulating attacks
 ![image](https://github.com/user-attachments/assets/130d0896-59c0-4c7c-aecf-259b13aa13cc)
