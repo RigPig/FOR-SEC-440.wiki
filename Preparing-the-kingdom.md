@@ -58,4 +58,10 @@ Command 1 installs sysmon with the config file, command 2 verifies the install
 I just pinged google.com via cmd, and we can see that sysmon collected it. Sysmon is up and running via the config file on our client victim VM. Now to get it running on the 5 windows server VMs
 ![image](https://github.com/user-attachments/assets/edc23535-82d1-4ee8-b6f7-d8f01c4d784b)
 
+## Sysmon download on the 5 windows server boxes
+- I will be attempting a fellow classmates steps to manually get sysmon on the boxes since SysmonConfigPusher won't work on the boxes with no internet.
+
+![image](https://github.com/user-attachments/assets/45f523e6-fbbb-40ef-82f2-713b02f97e0b)
+
+
 
