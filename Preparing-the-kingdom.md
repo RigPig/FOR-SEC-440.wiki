@@ -9,6 +9,15 @@ In order for a mans kingdom to be taken, he must have one first 😈
 
 ###  DC01
 "domain" : "sevenkingdoms.local"
+![image](https://github.com/user-attachments/assets/eaa20d12-d34a-4af3-b615-b7e1df6863ae)
+
+### DC02
+![image](https://github.com/user-attachments/assets/c734a9c0-ce7a-4e96-93e5-ab04a6801999)
+ "domain" : "north.sevenkingdoms.local"
+
+### DC03
+
+"domain" : "essos.local"
 
 ## Windows 11 Client victim
 - Will be the main victim PC when simulating attacks
