@@ -89,6 +89,7 @@ I just pinged google.com via cmd, and we can see that sysmon collected it. Sysmo
 
 - download the sysmon exec / config
 `sysmon.exe -accepteula -i sysmonconfig-export.xml`
+`sysmon.exe -c`
 
 
 
