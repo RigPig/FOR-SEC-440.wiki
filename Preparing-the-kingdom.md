@@ -13,6 +13,9 @@ Domain controllers to monitor and centralize their endpoints with Sysmon & Veloc
 
 ## north.sevenkingdoms.local
 
+![{73CB6DC8-6247-4645-AEB4-5198B79E3F75}](https://github.com/user-attachments/assets/ecbc777f-d6a8-48e4-91f7-e34bb034223a)
+
+
 - DC02
 ![image](https://github.com/user-attachments/assets/c734a9c0-ce7a-4e96-93e5-ab04a6801999)
  "domain" : "north.sevenkingdoms.local"
@@ -24,13 +27,13 @@ Domain controllers to monitor and centralize their endpoints with Sysmon & Veloc
 
 ## sevenkingdoms.local
 
+![{97AE18E1-6CB6-4CA4-913A-3D66E05D6029}](https://github.com/user-attachments/assets/a592ed07-450a-4c4a-9086-3c532b05cee4)
+
+
 -  DC01
 "domain" : "sevenkingdoms.local"
 ![image](https://github.com/user-attachments/assets/eaa20d12-d34a-4af3-b615-b7e1df6863ae)
 
-- SRV-02
-"domain" : "north.sevenkingdoms.local"
-![image](https://github.com/user-attachments/assets/50a0c8c3-d2f3-48fd-a283-d96a83ddde4d)
 
 
 
