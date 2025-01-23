@@ -91,6 +91,15 @@ I just pinged google.com via cmd, and we can see that sysmon collected it. Sysmo
 `sysmon.exe -accepteula -i sysmonconfig-export.xml`
 `sysmon.exe -c`
 
+# Velociraptor
+to go on the Xubuntu VM as server
+
+-wget linux download
+`chmod +x velociraptor-xyz-linux-amd64`
+`sudo ./velociraptor-xyz-linux-amd64 config generate -i`
+
+
+
 
 
 
