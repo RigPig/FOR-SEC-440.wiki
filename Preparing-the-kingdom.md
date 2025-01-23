@@ -20,6 +20,15 @@ In order for a mans kingdom to be taken, he must have one first 😈
 
 "domain" : "essos.local"
 
+### SRV-02
+"domain" : "north.sevenkingdoms.local"
+![image](https://github.com/user-attachments/assets/50a0c8c3-d2f3-48fd-a283-d96a83ddde4d)
+
+### SRV-03
+"domain" : "essos.local"
+![image](https://github.com/user-attachments/assets/fec40d1f-4968-4f03-8a87-3482976d627a)
+
+
 ## Windows 11 Client victim
 - Will be the main victim PC when simulating attacks
 ![image](https://github.com/user-attachments/assets/130d0896-59c0-4c7c-aecf-259b13aa13cc)
@@ -29,3 +38,6 @@ In order for a mans kingdom to be taken, he must have one first 😈
 ![image](https://github.com/user-attachments/assets/51d92b22-e6a6-425e-8ae5-70535e76b312)
 
 ## Ubuntu VM
+- remote management and installation of Zeek and Velociraptor
+![image](https://github.com/user-attachments/assets/0b96abab-2953-4b3e-b08a-61a70625a0ee)
+
