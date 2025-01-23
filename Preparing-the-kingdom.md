@@ -16,6 +16,7 @@ In order for a mans kingdom to be taken, he must have one first 😈
  "domain" : "north.sevenkingdoms.local"
 
 ### DC03
+![image](https://github.com/user-attachments/assets/000c03b7-d300-4022-a74b-a697557d275f)
 
 "domain" : "essos.local"
 
