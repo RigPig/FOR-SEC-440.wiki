@@ -80,12 +80,17 @@ I just pinged google.com via cmd, and we can see that sysmon collected it. Sysmo
 ![image](https://github.com/user-attachments/assets/edc23535-82d1-4ee8-b6f7-d8f01c4d784b)
 
 ## Sysmon download on the 5 windows server boxes
-- I will be attempting a fellow classmates steps to manually get sysmon on the boxes since SysmonConfigPusher won't work on the boxes with no internet.
+- Elevate "vagrant" account to enerprise admin
 
-![image](https://github.com/user-attachments/assets/45f523e6-fbbb-40ef-82f2-713b02f97e0b)
+- On kali:
+`python3 -m http.server 8000` in the directory of the sysmon exec and xml config file
 
-Some CURL and WGET magic to get the sysmon exec and the config file:
-![image](https://github.com/user-attachments/assets/e733e5d4-c871-4173-a8d0-8c1ea9ab6042)
+- Use vagrant on any of the windows boxes to access the webserver 
+
+- download the sysmon exec / config
+`sysmon.exe -accepteula -i sysmonconfig-export.xml`
+
+
 
 
 
