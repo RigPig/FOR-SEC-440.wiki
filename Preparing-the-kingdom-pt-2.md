@@ -5,11 +5,22 @@ to go on the Xubuntu VM as server
 `chmod +x velociraptor-xyz-linux-amd64`
 `sudo ./velociraptor-xyz-linux-amd64 config generate -i`
 
+- Used dpkg to install the .deb server file
+
+![image](https://github.com/user-attachments/assets/39b4f89f-c995-4338-978b-a7f732dfcf02)
+
+After it is seen as a running service 
+![image](https://github.com/user-attachments/assets/c015d4d0-19b7-4041-acac-bc13653ffbd2)
+- Listening on its IP on port 8889
+
+## Problem - Kali box can't access 
+
 Velociraptor interactive prompts
 
 -output of velociraptor server download
 ![image](https://github.com/user-attachments/assets/d3199695-f08d-430e-8d73-d333cd34e58e)
 
+![image](https://github.com/user-attachments/assets/f4b41d3f-3c78-4bb7-9ebd-f9f63e61a3ad)
 
 
 
