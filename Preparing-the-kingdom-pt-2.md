@@ -7,6 +7,7 @@ to go on the Xubuntu VM as server
 
 Velociraptor interactive prompts
 
-![image](https://github.com/user-attachments/assets/342d1174-220b-476e-ade3-dca486cdde17)
+-output of velociraptor server download
+![image](https://github.com/user-attachments/assets/d3199695-f08d-430e-8d73-d333cd34e58e)
 
-![image](https://github.com/user-attachments/assets/a1c80f2d-a0f7-4ca8-a486-46ad01d07034)
+
