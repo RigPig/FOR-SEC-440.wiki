@@ -23,6 +23,9 @@ Velociraptor interactive prompts
 ![image](https://github.com/user-attachments/assets/f4b41d3f-3c78-4bb7-9ebd-f9f63e61a3ad)
 
 
+- Creating a user 
+![image](https://github.com/user-attachments/assets/3bcb562e-98d9-4cd3-a049-ade225961b72)
+
 
 
 
