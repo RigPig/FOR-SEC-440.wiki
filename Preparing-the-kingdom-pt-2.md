@@ -42,7 +42,7 @@ Velociraptor interactive prompts
 ![image](https://github.com/user-attachments/assets/dba6912f-1f07-492c-89d2-e9b932506963)
 
 ![image](https://github.com/user-attachments/assets/73bdbcc5-f9a1-426e-a585-21506c14917f)
-I used the wrong velociraptor prefix lolllllllllllll!!!! Its 11:17 on a Friday 😔 
+I used the wrong velociraptor prefix lolllllllllllll!!!! Its 11:17 PM on a Friday 😔 
 
 # Velociraptor client
 
