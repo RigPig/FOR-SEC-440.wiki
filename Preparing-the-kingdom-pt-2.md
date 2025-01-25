@@ -20,7 +20,7 @@ After it is seen as a running service
 - I changed the config file to bind to 192.168.56.201 - its other broadcast address - and reconfigured the server. I had GUI access from kali.
 
 ## Next problem
-- I did not have a
+- I did not have a user account to access the gui. I forgot to make one. I forgot that I forgot to make one and started overthinking everything 😅 It took up too much of my time.
 
 Velociraptor interactive prompts
 
