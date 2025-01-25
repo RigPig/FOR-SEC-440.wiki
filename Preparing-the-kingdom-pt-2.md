@@ -15,6 +15,13 @@ After it is seen as a running service
 
 ## Problem - Kali box can't access 
 
+- I initially configured Velociraptor with the ip 192.168.2.118. Kali could not access the IP/Port configuration of velociraptor through this.
+
+- I changed the config file to bind to 192.168.56.201 - its other broadcast address - and reconfigured the server. I had GUI access from kali.
+
+## Next problem
+- I did not have a
+
 Velociraptor interactive prompts
 
 -output of velociraptor server download
