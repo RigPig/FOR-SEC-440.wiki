@@ -27,7 +27,7 @@ Velociraptor interactive prompts
 -output of velociraptor server download
 ![image](https://github.com/user-attachments/assets/d3199695-f08d-430e-8d73-d333cd34e58e)
 
-![image](https://github.com/user-attachments/assets/f4b41d3f-3c78-4bb7-9ebd-f9f63e61a3ad)
+!# [image](https://github.com/user-attachments/assets/f4b41d3f-3c78-4bb7-9ebd-f9f63e61a3ad)
 
 
 - Creating a user 
@@ -43,3 +43,26 @@ Velociraptor interactive prompts
 
 ![image](https://github.com/user-attachments/assets/73bdbcc5-f9a1-426e-a585-21506c14917f)
 I used the wrong velociraptor prefix lolllllllllllll!!!! Its 11:17 on a Friday 😔 
+
+# Velociraptor client
+
+- I need to get two files to all of the windows devices across these three domains. These are my steps.
+
+1. wget the velociraptor windows executable to my kali device.
+2. SCP the clients.config.yaml file from my xubuntu device to my kali device.
+
+![image](https://github.com/user-attachments/assets/bf39bd8b-8de8-455f-a8d4-81e0c80016d5)
+![image](https://github.com/user-attachments/assets/128d3b19-9c76-4c73-84da-eb2c0af8ab55)
+
+- From the directory with both the files, broadcast them on a webserver:
+![image](https://github.com/user-attachments/assets/bc28aff3-192d-452f-b89c-08788fcca96a)
+
+... and access it from my windows devices
+![image](https://github.com/user-attachments/assets/2daa3859-9e89-41b1-a303-666d415e744c)
+
+
+
+
+
+
+
