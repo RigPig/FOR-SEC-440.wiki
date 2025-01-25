@@ -27,7 +27,7 @@ Velociraptor interactive prompts
 -output of velociraptor server download
 ![image](https://github.com/user-attachments/assets/d3199695-f08d-430e-8d73-d333cd34e58e)
 
-!# [image](https://github.com/user-attachments/assets/f4b41d3f-3c78-4bb7-9ebd-f9f63e61a3ad)
+![image](https://github.com/user-attachments/assets/f4b41d3f-3c78-4bb7-9ebd-f9f63e61a3ad)
 
 
 - Creating a user 
