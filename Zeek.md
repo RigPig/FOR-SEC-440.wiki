@@ -1,6 +1,7 @@
 # Installation
 
 - add the Zeek repository from the openSUSE Build Service (OBS), import the necessary GPG key, update the package index, and then install Zeek 6.0 on Ubuntu 22.04.
+
 `echo 'deb http://download.opensuse.org/repositories/security:/zeek/xUbuntu_22.04/ /' | sudo tee /etc/apt/sources.list.d/security:zeek.list`
 ``
 - Copy zeek script to my xubuntu device
