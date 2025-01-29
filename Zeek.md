@@ -38,17 +38,24 @@
 
 1 conn.log
 * summarizes network connections observed in traffic
+
 2 dns.log
 * logs all DNS queries and responses
+
 3 weird.log
 * logs unusual network behaviors
+
 4 dce_rpc.lolg
 * captures activity related to some obscure protocol
+
 5 kerberos.log
 * logs kerb auth traffic
+
 6 packet_filter.log
 * info relating to packets filtered or dropped during capture
+
 7 reporter.log
 * logs warnings that zeek encountered
+
 8 smb_mapping.log
 * logs SMB protocol activity
