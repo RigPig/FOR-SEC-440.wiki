@@ -194,3 +194,5 @@ Deliverable #4.3 – How can we identify each file and from where it was downloa
 ![image](https://github.com/user-attachments/assets/d750b308-edc6-47e4-b7fa-e539782b796e)
 
 - This HTTP file came from the IP 95.110.193.132
+
+**It is all a matter of matching log file entries to the files themselves.**
