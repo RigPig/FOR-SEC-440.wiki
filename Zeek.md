@@ -69,7 +69,7 @@
 
 1. `ts` or timestamp, marks the time of when the connection was observed
 2. `uid` or unique ID, to identify connections
-3. `id.orig_h' , `id.orig_p' IP and port of host
-4. `id.resp_h' , `id..resp_p' IP and port responding host (receiver of connection) 
+3. `id.orig_h id.orig_p' IP and port of host
+4. `id.resp_h id..resp_p' IP and port responding host (receiver of connection) 
 ... and many other headers
 
