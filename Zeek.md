@@ -14,9 +14,11 @@
 `nano ~/.bashrc`
 - modify the system's PATH environment variable to include the directory /opt/zeek/bin, where the Zeek binaries are installed
 
+![image](https://github.com/user-attachments/assets/6130d8ff-7e1b-4b0b-a06e-652eaab467f0)
+
 ## Deliverable #1.1 – Show the version number of Zeek after installing it on your Linux system
 
 ![image](https://github.com/user-attachments/assets/c3ea9deb-d5d9-4bf3-8e43-c3ceb5a1d000)
 
 # Capturing and Analyzing Network Traffic
-![image](https://github.com/user-attachments/assets/6130d8ff-7e1b-4b0b-a06e-652eaab467f0)
+
