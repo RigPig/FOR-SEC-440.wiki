@@ -9,4 +9,5 @@
 
 `nano ~/.bashrc`
 - add these lines
+
 ![image](https://github.com/user-attachments/assets/6130d8ff-7e1b-4b0b-a06e-652eaab467f0)
