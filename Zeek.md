@@ -197,4 +197,9 @@ Deliverable #4.3 – How can we identify each file and from where it was downloa
 
 **It is all a matter of matching log file entries to the files themselves.**
 
-# 
+# Network analysis of domain environment
+- Lets clear my windows event logs first
+`for /F "tokens=*" %1 in ('wevtutil.exe el') DO wevtutil.exe cl "%1"` via cmd of my dc01 device. A for loop that loops over all logs in the system and clears them. 
+
+on my kali device `sudo crackmapexec smb 192.168.56.1/24`
+
