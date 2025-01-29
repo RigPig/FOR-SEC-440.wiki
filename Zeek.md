@@ -155,8 +155,13 @@
 ![image](https://github.com/user-attachments/assets/5833aadd-87ac-4340-b82b-96597a93f761)
 
 - All 4 pcap files in their own directories so no overwriting 
-
+- Put the `extract-all-files.zeek` script in all of the directories
 ![image](https://github.com/user-attachments/assets/6c0c5056-d4ea-4bd5-a60b-3edf4e46ea6e)
 
+So whats the run down of this?
+
+-Took a PCAP file from some dudes blog and ran it against the `extract-all-files.zeek` script with zeek
+- As a result, Zeek analyzed the PCAP file, generated logs, and extracted files from the ftraffic into `extract_files/`
+![image](https://github.com/user-attachments/assets/931e4a8f-6a8f-446f-b16e-66f61024cf98)
 
 
