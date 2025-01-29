@@ -203,3 +203,11 @@ Deliverable #4.3 – How can we identify each file and from where it was downloa
 
 on my kali device `sudo crackmapexec smb 192.168.56.1/24`
 
+- Started a zeek capture outputting to traffic.pcap, then use crapmap to scan SMB on all hosts in 192.168.56.1/24 subnet
+![image](https://github.com/user-attachments/assets/b012c6ae-e582-40ef-8afa-4ba9f8b45519)
+
+- `cat conn.log | column -t | less -S` check the connections log file generated
+
+- Based on the origin and response addresses, it seems crackmap parsed all my windows devices
+![image](https://github.com/user-attachments/assets/f418ec0e-3cab-4a68-9b86-c39dc6bc2473)
+
