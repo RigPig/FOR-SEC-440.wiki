@@ -183,3 +183,14 @@ So whats the run down of this?
 ![image](https://github.com/user-attachments/assets/500eb193-8435-41d9-8149-f7ee17deb4ab)
 
 Deliverable #4.3 – How can we identify each file and from where it was downloaded? 
+
+-Here, we need to cross examine the log files with the extracted files from the ran script. Lets use an example.
+
+- I want to identify where this HTTP file with the uid `FLJThI1Z4e87TuaiN4` came from.
+![image](https://github.com/user-attachments/assets/e2abeaf6-673e-44a4-a85e-346af0a6d603)
+
+- grep the log file, `grep "FLJThI1Z4e87TuaiN4" files.log | less -S`
+
+![image](https://github.com/user-attachments/assets/d750b308-edc6-47e4-b7fa-e539782b796e)
+
+- This HTTP file came from the IP 95.110.193.132
