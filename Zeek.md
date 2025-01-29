@@ -213,3 +213,17 @@ on my kali device `sudo crackmapexec smb 192.168.56.1/24`
 
 ![image](https://github.com/user-attachments/assets/a93f1915-7633-46a6-a76f-621b33538c8c)
 
+Deliverable #5.2 – Check the Windows Event Logs for all of the events below and provide screenshots and explanations to your findings. 
+
+1. Network Connections
+
+2. Null Sessions 
+
+3. User Enumeration
+
+4. Weird User Logon/Logoff
+- Here we have windows logging an anonymous login from the IP of my kali device.
+![image](https://github.com/user-attachments/assets/b326036c-283b-4c5b-9ae2-c948d7dc5cd8)
+
+- I suspect it was the result of this crackmapexec command
+![image](https://github.com/user-attachments/assets/44339889-a541-40d4-90e0-511ca0ddf20f)
