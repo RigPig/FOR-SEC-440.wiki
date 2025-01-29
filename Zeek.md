@@ -29,3 +29,11 @@
 
 ![image](https://github.com/user-attachments/assets/781b6b00-2211-4b28-b971-6a8d087bc7a7)
 
+- process the goad.pcap file using Zeek, analyzing its contents and generating logs 
+`/opt/zeek/bin/zeek –Cr goad.pcap`
+
+## /opt/zeek/bin/zeek –Cr goad.pcap
+
+![image](https://github.com/user-attachments/assets/3d53b5e4-bec8-4f1b-9267-8450f118fcd1)
+
+
