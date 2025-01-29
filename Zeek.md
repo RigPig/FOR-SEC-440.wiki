@@ -211,3 +211,5 @@ on my kali device `sudo crackmapexec smb 192.168.56.1/24`
 - Based on the origin and response addresses, it seems crackmap parsed all my windows devices
 ![image](https://github.com/user-attachments/assets/f418ec0e-3cab-4a68-9b86-c39dc6bc2473)
 
+![image](https://github.com/user-attachments/assets/a93f1915-7633-46a6-a76f-621b33538c8c)
+
