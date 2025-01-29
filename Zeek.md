@@ -235,3 +235,7 @@ A `NULL SID` (anonymous login) detected, from the same crackmapexec login I trie
 
 - I suspect it was the result of this crackmapexec command
 ![image](https://github.com/user-attachments/assets/44339889-a541-40d4-90e0-511ca0ddf20f)
+
+# Reflection
+Today I gained an abundance of tools to my offensive and defensive arsenal, and got to understand what it is really like to monitor a network and correlate logs, files, and events. I wonder further how you can in a real scenario you would configure Zeek to automatically notify a network admin of something suspicious, for example, if any network info matches whatever, send an email to this email address. I am also interested in the scripting side of zeek, and how large enterprises today use scripts to detect specific threat patterns. I feel like I have a good understanding of what Zeek is and how it works, but there is still much to learn.
+Using CrackMapExec to generate windows logs while zeek is monitoring is very interesting. It solidified the "white hat" approach that Professor mentioned in class #1. 
