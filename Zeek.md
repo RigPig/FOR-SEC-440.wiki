@@ -32,7 +32,7 @@
 - process the goad.pcap file using Zeek, analyzing its contents and generating logs 
 `/opt/zeek/bin/zeek –Cr goad.pcap`
 
-## /opt/zeek/bin/zeek –Cr goad.pcap
+## Deliverable #2.2 – How many files were created, and what do they represent?
 
 ![image](https://github.com/user-attachments/assets/3d53b5e4-bec8-4f1b-9267-8450f118fcd1)
 
