@@ -136,7 +136,10 @@
 
 ![image](https://github.com/user-attachments/assets/87a8c72f-91cd-4c0d-a343-917e6554bfc1)
 
-
+4. Where is the zeekbase and zeekscriptdir for Zeek
+- `config`
+- find its output
+![image](https://github.com/user-attachments/assets/4485c8bd-6602-4de4-a64e-8da454a8787d)
 
 
 
