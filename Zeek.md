@@ -59,3 +59,5 @@
 
 8 smb_mapping.log
 * logs SMB protocol activity
+
+## Deliverable #2.3 – Check the contents of the “conn.log” file. What does the headers in the file mean, and what do values such as (ts, uid, id.orig_h, id.orig_p, etc) represent 
