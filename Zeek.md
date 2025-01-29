@@ -60,4 +60,16 @@
 8 smb_mapping.log
 * logs SMB protocol activity
 
-## Deliverable #2.3 – Check the contents of the “conn.log” file. What does the headers in the file mean, and what do values such as (ts, uid, id.orig_h, id.orig_p, etc) represent 
+## Deliverable #2.3 – Check the contents of the “conn.log” file. What does the headers in the file mean, and what do values such as (ts, uid, id.orig_h, id.orig_p, etc) represent?
+
+- The connection summary log of what zeek captured
+![image](https://github.com/user-attachments/assets/74802385-8ca0-4493-ab4e-5fa05396697e)
+
+- The headers give details of all the captured connections. 
+
+1. `ts` or timestamp, marks the time of when the connection was observed
+2. `uid` or unique ID, to identify connections
+3. `id.orig_h', `id.orig_p' IP and port of host
+4. `id.resp_h', `id..resp_p' IP and port responding host (receiver of connection) 
+... and many other headers
+
