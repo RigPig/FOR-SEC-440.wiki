@@ -91,6 +91,8 @@
 
 ![image](https://github.com/user-attachments/assets/f3d80303-66b4-480e-8129-75cb2e78cdb8)
 
+# Configuring Zeek using ZeekControl
+
 
 
 
