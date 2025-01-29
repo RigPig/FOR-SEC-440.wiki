@@ -151,7 +151,8 @@
 # Using Zeek Scripts 
  
 - downloaded scripts from https://malware-traffic-analysis.net/2018/05/24/index2.html to my kali box, `scp` them to my Ubuntu box
-https://malware-traffic-analysis.net/2018/05/24/index2.html
+
+![image](https://github.com/user-attachments/assets/5833aadd-87ac-4340-b82b-96597a93f761)
 
 
 
