@@ -93,6 +93,7 @@
 
 # Configuring Zeek using ZeekControl
 
+**The ZeekControl Shell can be used to check Zeek and to deploy, start, restart, and stop Zeek, plus other stuff**
 
-
+`sudo /opt/zeek/bin/zeekctl` to start ZeekControl
 
