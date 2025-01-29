@@ -60,6 +60,10 @@ I used the wrong velociraptor prefix lolllllllllllll!!!! Its 11:17 PM on a Frida
 ... and access it from my windows devices
 ![image](https://github.com/user-attachments/assets/2daa3859-9e89-41b1-a303-666d415e744c)
 
+## Problem: No GUI access again
+For the past few days I haven't been able to access to GUI. I did another clean velociraptor server install with a just as clean of a mindset and I was able to access the GUI. I'm not sure what the exact problem was, I was getting many errors with conflicting ports, sometimes the bind address would change back to the loopback even after I changed and saved it to my .56 interface. Maybe it was something else. But I was now able to confirm the clients install.
+
+![{D692928B-C10B-433E-8B95-D57F28ADC054}](https://github.com/user-attachments/assets/02730bac-8169-4518-ad5b-75cfaf6a981c)
 
 
 
