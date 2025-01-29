@@ -83,5 +83,14 @@
 
 ![image](https://github.com/user-attachments/assets/d9e146c4-3380-4571-b03d-4a37437d101d)
 
- 
+ ## Deliverable #2.5 – Where did you find the details for the domains you accessed in your testing? Provide answers for each of the three tests you made at the beginning of this part of the lab.
+
+- as mentioned earlier, domain details are found in the dns.log file.
+
+- zeek-cut can be used on the file to look up specifics
+
+![image](https://github.com/user-attachments/assets/f3d80303-66b4-480e-8129-75cb2e78cdb8)
+
+
+
 
