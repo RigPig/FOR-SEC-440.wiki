@@ -140,12 +140,13 @@
 
 ![image](https://github.com/user-attachments/assets/87a8c72f-91cd-4c0d-a343-917e6554bfc1)
 
-4 - 5. Where is the zeekbase and zeekscriptdir for Zeek, Zeek version
+4 - 6. Where is the zeekbase and zeekscriptdir for Zeek, Zeek version, log location
 - `config`
 - find the outputs
 
 ![image](https://github.com/user-attachments/assets/4485c8bd-6602-4de4-a64e-8da454a8787d)
 
+![image](https://github.com/user-attachments/assets/21ecee81-fcaf-4091-9224-fcb3fa9e56a4)
 
 
 
