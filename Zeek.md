@@ -216,8 +216,14 @@ on my kali device `sudo crackmapexec smb 192.168.56.1/24`
 Deliverable #5.2 – Check the Windows Event Logs for all of the events below and provide screenshots and explanations to your findings. 
 
 1. Network Connections
+-Sysmon logs network connections that it detects
+![image](https://github.com/user-attachments/assets/f3e4a3ac-1c24-442a-8f31-fa3b3be3bec2)
+
 
 2. Null Sessions 
+A `NULL SID` (anonymous login) detected, from the same crackmapexec login I tried down below.
+![image](https://github.com/user-attachments/assets/312d7005-34cf-4271-b8fe-7cb4256269e1)
+
 
 3. User Enumeration
 
