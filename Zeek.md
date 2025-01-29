@@ -22,3 +22,10 @@
 
 # Capturing and Analyzing Network Traffic
 
+- Starting off by capturing traffic on my primary interface
+`sudo /opt/zeek/bin/zeek -i ens192 –C -w goad.pcap`
+
+## Deliverable #2.1 – Run the Linux ‘file’ command against the goad.pcap file and provide a screenshot of the result.
+
+![image](https://github.com/user-attachments/assets/781b6b00-2211-4b28-b971-6a8d087bc7a7)
+
