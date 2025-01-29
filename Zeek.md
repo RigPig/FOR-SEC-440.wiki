@@ -164,4 +164,19 @@ So whats the run down of this?
 - As a result, Zeek analyzed the PCAP file, generated logs, and extracted files from the traffic into `extract_files/`
 ![image](https://github.com/user-attachments/assets/931e4a8f-6a8f-446f-b16e-66f61024cf98)
 
+## Deliverable 4.1 – After running the previous command, what changed in the directory where the results are stored?
+
+- What I just said pretty much sums this up. Zeek used the script to put the extracted files from the network traffic in the PCAP file in `/extract_files`.
+- Below is a screenshot of `sudo /opt/zeek/bin/zeek –Cr 2018-05-24-Trickbot-infection-on-single-host.pcap`
+![image](https://github.com/user-attachments/assets/bb1170dd-de00-44ff-8370-39d9d41db1dc)
+
+- We see a similar output of the logs generated, but we didn't run it against the file extraction script, so no new directory. 
+
+## Deliverable #4.2 – How can we check what file types are extracted?
+- `file extract_files/*` will output the type of file in the directory. The output is below. 
+![image](https://github.com/user-attachments/assets/328fc3ee-1ffa-4c8b-a983-19deede747ed)
+
+- We can combine this with `grep` to search for specifics: 
+`file extract_files/* | grep "executable"`
+![image](https://github.com/user-attachments/assets/500eb193-8435-41d9-8149-f7ee17deb4ab)
 
