@@ -36,4 +36,19 @@
 
 ![image](https://github.com/user-attachments/assets/3d53b5e4-bec8-4f1b-9267-8450f118fcd1)
 
-
+- conn.log
+* summarizes network connections observed in traffic
+- dns.log
+* logs all DNS queries and responses
+- weird.log
+* logs unusual network behaviors
+-dce_rpc.lolg
+* captures activity related to some obscure protocol
+- kerberos.log
+* logs kerb auth traffic
+- packet_filter.log
+* info relating to packets filtered or dropped during capture
+- reporter.log
+* logs warnings that zeek encountered
+- smb_mapping.log
+* logs SMB protocol activity
