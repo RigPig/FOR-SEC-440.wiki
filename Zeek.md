@@ -176,7 +176,10 @@ So whats the run down of this?
 - `file extract_files/*` will output the type of file in the directory. The output is below. 
 ![image](https://github.com/user-attachments/assets/328fc3ee-1ffa-4c8b-a983-19deede747ed)
 
+-Also note there are the logs that I talked about in deliverable 2.2
+
 - We can combine this with `grep` to search for specifics: 
 `file extract_files/* | grep "executable"`
 ![image](https://github.com/user-attachments/assets/500eb193-8435-41d9-8149-f7ee17deb4ab)
 
+Deliverable #4.3 – How can we identify each file and from where it was downloaded? 
