@@ -73,3 +73,15 @@
 4. `id.resp_h id..resp_p` IP and port responding host (receiver of connection) 
 ... and many other headers
 
+## Deliverable #2.4 – What are the results displayed, and how could we add to those results the duration and a unique identifier for each entry?
+
+-extracting specific files from the conn.log file
+`cat conn.log | zeek-cut id.orig_h id.orig_p id.resp_h id.resp_p proto`
+
+![image](https://github.com/user-attachments/assets/1989a2ee-7f23-4cd2-bf99-b6477a6cc866)
+- to add the duration and unique identifier to the output, I can add the `duration` and `uid` fields 
+
+![image](https://github.com/user-attachments/assets/d9e146c4-3380-4571-b03d-4a37437d101d)
+
+ 
+
