@@ -101,17 +101,23 @@
 
 1. Status of Zeek
 - run `status`
+
 ![image](https://github.com/user-attachments/assets/c6c02997-be34-46a4-954f-261181b206d8)
 
 2. Type of deployment
 - can run `nodes`, but also is displayed in the status
+
 ![image](https://github.com/user-attachments/assets/fb102503-e7fd-4e81-9820-141a57cc027a)
 
 3. Where is it running 
 - `config`
+
 ![image](https://github.com/user-attachments/assets/0ef3342e-d559-4aa4-8493-8a3b085e07ec)
 
 4. When did it start
+- `deploy` zeek then check its current running `status`
+
+![image](https://github.com/user-attachments/assets/a11f4fcf-ac85-4ff9-ad9e-757c582243c9)
 
 
 
