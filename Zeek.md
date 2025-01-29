@@ -119,6 +119,10 @@
 
 ![image](https://github.com/user-attachments/assets/a11f4fcf-ac85-4ff9-ad9e-757c582243c9)
 
+### problem - error when deploying zeek
+![image](https://github.com/user-attachments/assets/d75e9efe-27ce-4106-a65b-7a84d622f715)
+
+- Fixed by modifying `/opt/zeek/etc/node.cfg` and change the interface of that I used Zeek to watch on
 ## Deliverable #3.2 – Answer based on that the following:
 
 1. Print the disk usage stats with `df`
@@ -141,7 +145,7 @@
 - find the outputs
 
 ![image](https://github.com/user-attachments/assets/4485c8bd-6602-4de4-a64e-8da454a8787d)
-![image](https://github.com/user-attachments/assets/81a17352-ad69-4818-820a-2e1a0c003d18)
+
 
 
 
