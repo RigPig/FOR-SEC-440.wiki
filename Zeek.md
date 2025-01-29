@@ -219,13 +219,15 @@ Deliverable #5.2 – Check the Windows Event Logs for all of the events below an
 -Sysmon logs network connections that it detects
 ![image](https://github.com/user-attachments/assets/f3e4a3ac-1c24-442a-8f31-fa3b3be3bec2)
 
-
 2. Null Sessions 
 A `NULL SID` (anonymous login) detected, from the same crackmapexec login I tried down below.
 ![image](https://github.com/user-attachments/assets/312d7005-34cf-4271-b8fe-7cb4256269e1)
 
-
 3. User Enumeration
+![image](https://github.com/user-attachments/assets/0b60d901-b156-4459-982f-e438d58626a7)
+- This event log makes sense since in the command above I didn't specify a user
+![image](https://github.com/user-attachments/assets/dc96f3b4-9120-4e3b-afd8-948f4aa17789)
+
 
 4. Weird User Logon/Logoff
 - Here we have windows logging an anonymous login from the IP of my kali device.
