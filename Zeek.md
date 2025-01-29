@@ -161,7 +161,7 @@
 So whats the run down of this?
 
 -Took a PCAP file from some dudes blog and ran it against the `extract-all-files.zeek` script with zeek
-- As a result, Zeek analyzed the PCAP file, generated logs, and extracted files from the ftraffic into `extract_files/`
+- As a result, Zeek analyzed the PCAP file, generated logs, and extracted files from the traffic into `extract_files/`
 ![image](https://github.com/user-attachments/assets/931e4a8f-6a8f-446f-b16e-66f61024cf98)
 
 
