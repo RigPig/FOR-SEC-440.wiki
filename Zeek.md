@@ -12,6 +12,6 @@
 - Noting that its file extension is .bro which is weird to me
 
 `nano ~/.bashrc`
-- add these lines
+- modify the system's PATH environment variable to include the directory /opt/zeek/bin, where the Zeek binaries are installed
 
 ![image](https://github.com/user-attachments/assets/6130d8ff-7e1b-4b0b-a06e-652eaab467f0)
