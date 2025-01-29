@@ -119,5 +119,25 @@
 
 ![image](https://github.com/user-attachments/assets/a11f4fcf-ac85-4ff9-ad9e-757c582243c9)
 
+## Deliverable #3.2 – Answer based on that the following:
+
+1. Print the disk usage stats with `df`
+
+![image](https://github.com/user-attachments/assets/56447b67-1c93-417a-afd8-209bf9709e9d)
+
+2. Show what scripts are currently loaded with `scripts`
+
+![image](https://github.com/user-attachments/assets/c5cf3b1a-570e-48b3-80a8-02273e7243b2)
+
+3. Deploy command
+- performs its initial setup 
+- starts zeek
+- applies any changes from scripts / config 
+
+![image](https://github.com/user-attachments/assets/87a8c72f-91cd-4c0d-a343-917e6554bfc1)
+
+
+
+
 
 
