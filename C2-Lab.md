@@ -63,6 +63,7 @@ connection established
 ![{2E0AC9E4-9EC1-4FA5-AC52-7FA283297716}](https://github.com/user-attachments/assets/f7b0fb24-a272-4734-b67c-2399ed7565b1)
 
 ## PPID Spoofing
+> Remember, A PID (Process ID) is a unique number assigned by the operating system (OS) to every running process.
 - We want a defender to see our implant as a normal process
 
 - take the process ID of explorer
