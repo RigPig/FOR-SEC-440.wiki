@@ -1,6 +1,6 @@
 Sudo apt update && sudo apt install sliver
 
-`silver-server`
+`sliver-server`
 
 ### problem: GPKG error
 - will come back to later, for now sliver is installed
