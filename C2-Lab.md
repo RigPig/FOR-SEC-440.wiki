@@ -66,7 +66,14 @@ connection established
 - We want a defender to see our implant as a normal process
 
 - take the ID of explorer
+
 ![{DF3A1912-B640-47A2-975D-A03E8C740AA2}](https://github.com/user-attachments/assets/b96b3bf4-5709-41a7-9e02-f8bc2f284a8d)
 
+- make the windows device think that mspaint has windows explorer parent
+
+![{A501D14B-F1B2-4464-9DFA-A506556018D3}](https://github.com/user-attachments/assets/97d2f234-1bad-4e15-b363-13d3b6f68b9d)
+
+
+![image](https://github.com/user-attachments/assets/ab1bb3f7-6d44-4647-a7cf-c5298e4b1c1c)
 
 
