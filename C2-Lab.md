@@ -60,6 +60,7 @@ connection established
 
 - Now remotely controlling the windows DC01 device
 ![image](https://github.com/user-attachments/assets/003bf624-9dcd-46fc-b16e-eb781a7b690f)
+![{2E0AC9E4-9EC1-4FA5-AC52-7FA283297716}](https://github.com/user-attachments/assets/f7b0fb24-a272-4734-b67c-2399ed7565b1)
 
 
 
