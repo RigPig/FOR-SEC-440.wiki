@@ -46,7 +46,21 @@ Sudo apt update && sudo apt install sliver
 
 ![{BBCAB6F3-03AB-4AAE-B675-8BA2FA8FF3CC}](https://github.com/user-attachments/assets/7c957310-31f9-4d87-af62-663ed8e1292b)
 
+- Go to the directory with the implant and broadcast it on a webserver
 
 ![{FE7E03C8-27EE-48AA-BA14-6463A0F917D9}](https://github.com/user-attachments/assets/059f0fc2-61d9-4b0a-987a-c1dda3dddc55)
+
+- From windows device:
+
+![image](https://github.com/user-attachments/assets/a534619b-100d-4f84-b987-307822befbea)
+
+- On kali:
+connection established
+![image](https://github.com/user-attachments/assets/d9bde193-07a0-4a44-b30f-a7a19388615a)
+
+- Now remotely controlling the windows DC01 device
+![image](https://github.com/user-attachments/assets/003bf624-9dcd-46fc-b16e-eb781a7b690f)
+
+
 
 
