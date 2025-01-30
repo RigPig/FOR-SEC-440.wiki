@@ -77,4 +77,9 @@ connection established
 
 ![image](https://github.com/user-attachments/assets/ab1bb3f7-6d44-4647-a7cf-c5298e4b1c1c)
 
+![{6FD14B99-5F53-4C0A-A507-2BF52E6F7026}](https://github.com/user-attachments/assets/b1d35e9c-ea1d-4aa0-af0c-1d5c0b0434f9)
+
+- Note the technique ID
+![image](https://github.com/user-attachments/assets/08fc563c-106e-453c-a63d-e32fa753b693)
+![image](https://github.com/user-attachments/assets/c5c9f30d-fd70-467c-8d4f-65b89e67d883)
 
