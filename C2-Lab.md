@@ -24,3 +24,15 @@ Sudo apt update && sudo apt install sliver
 
 ## import operator profile
 ![{20A44254-F041-4F23-BD6E-2E20536B123A}](https://github.com/user-attachments/assets/46f2192d-b460-4d90-a06e-75062cc78fb9)
+
+# Creating and using implants
+
+![{1B21DF13-AFDC-4092-B60A-AF485D547F33}](https://github.com/user-attachments/assets/7d847ea8-cb24-47d1-97f2-adee28b0b8dc)
+- Listening on 192.168.x.x, our target is a specific windows amd64 spec
+
+![{1B21DF13-AFDC-4092-B60A-AF485D547F33}](https://github.com/user-attachments/assets/bb70bb25-c89e-405a-85ad-af771efa8a1e)
+-randomizing the traffic with `--seconds --jitter`
+
+
+![{B5A5199E-A800-4BEF-A129-762F3FAC30CE}](https://github.com/user-attachments/assets/d7740950-5126-4875-bc20-146587ee5c29)
+
