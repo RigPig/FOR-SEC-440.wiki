@@ -74,7 +74,7 @@ connection established
 
 ![{A501D14B-F1B2-4464-9DFA-A506556018D3}](https://github.com/user-attachments/assets/97d2f234-1bad-4e15-b363-13d3b6f68b9d)
 
--we can see the PID of paint in sysinternals from the RCE
+- we can see the PID of paint in sysinternals from the RCE
 
 ![image](https://github.com/user-attachments/assets/ab1bb3f7-6d44-4647-a7cf-c5298e4b1c1c)
 
