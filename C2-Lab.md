@@ -64,6 +64,7 @@ connection established
 
 ## PPID Spoofing
 > Remember, A PID (Process ID) is a unique number assigned by the operating system (OS) to every running process.
+> Attackers spoof PIDs to hide from defenses. If notepad.exe is running powershell, that is suspicious.
 - We want a defender to see our implant as a normal process
 
 - take the process ID of explorer
@@ -83,4 +84,8 @@ connection established
 - Note the technique ID
 ![image](https://github.com/user-attachments/assets/08fc563c-106e-453c-a63d-e32fa753b693)
 ![image](https://github.com/user-attachments/assets/c5c9f30d-fd70-467c-8d4f-65b89e67d883)
+
+## Detection with sysmon
+
+
 
