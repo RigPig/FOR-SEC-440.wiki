@@ -32,8 +32,10 @@ Sudo apt update && sudo apt install sliver
 
 ![{1B21DF13-AFDC-4092-B60A-AF485D547F33}](https://github.com/user-attachments/assets/bb70bb25-c89e-405a-85ad-af771efa8a1e)
 
--randomizing the traffic with `--seconds --jitter`
+- randomizing the traffic with `--seconds --jitter`
 
 
 ![{B5A5199E-A800-4BEF-A129-762F3FAC30CE}](https://github.com/user-attachments/assets/d7740950-5126-4875-bc20-146587ee5c29)
+
+
 
