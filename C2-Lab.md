@@ -65,7 +65,7 @@ connection established
 ## PPID Spoofing
 - We want a defender to see our implant as a normal process
 
-- 
+- take the ID of explorer
 ![{DF3A1912-B640-47A2-975D-A03E8C740AA2}](https://github.com/user-attachments/assets/b96b3bf4-5709-41a7-9e02-f8bc2f284a8d)
 
 
