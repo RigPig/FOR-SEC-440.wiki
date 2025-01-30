@@ -37,5 +37,6 @@ Sudo apt update && sudo apt install sliver
 
 ![{B5A5199E-A800-4BEF-A129-762F3FAC30CE}](https://github.com/user-attachments/assets/d7740950-5126-4875-bc20-146587ee5c29)
 
+![{BBCAB6F3-03AB-4AAE-B675-8BA2FA8FF3CC}](https://github.com/user-attachments/assets/7c957310-31f9-4d87-af62-663ed8e1292b)
 
 
