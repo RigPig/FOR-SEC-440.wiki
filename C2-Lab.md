@@ -40,9 +40,6 @@ Sudo apt update && sudo apt install sliver
 ![{17F959F3-53FC-4B04-A8F5-9FCE0923F33D}](https://github.com/user-attachments/assets/be943d16-87f0-4d90-85a4-195c51ef3329)
 
 
-
-
-
 ![{B5A5199E-A800-4BEF-A129-762F3FAC30CE}](https://github.com/user-attachments/assets/d7740950-5126-4875-bc20-146587ee5c29)
 
 - note the different implant types, session and beacon
