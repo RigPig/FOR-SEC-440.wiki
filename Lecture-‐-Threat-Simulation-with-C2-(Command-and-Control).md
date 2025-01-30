@@ -11,7 +11,12 @@
 
 C2 - Designed to provide post-exploitation, maintaining access, evasion
 
+![{BFEB19DC-70B3-4210-A81A-60826399EA45}](https://github.com/user-attachments/assets/4b75e78a-bb08-4b3a-95cb-87e275aa7f0a)
+
+
 ## Silver C2
+
+![{454FF0ED-9E79-4691-87F5-EDB1447B8C0D}](https://github.com/user-attachments/assets/68e2a043-165e-406b-856c-a2398801a358)
 
 - Framework that provides advanced capabilities for covertly managing and controlling remote systems
 
