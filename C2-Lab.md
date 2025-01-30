@@ -36,7 +36,7 @@ Sudo apt update && sudo apt install sliver
 
 - randomizing the traffic with `--seconds --jitter`
 
-### profile breakdown
+###session profile breakdown
 ![{17F959F3-53FC-4B04-A8F5-9FCE0923F33D}](https://github.com/user-attachments/assets/be943d16-87f0-4d90-85a4-195c51ef3329)
 
 
