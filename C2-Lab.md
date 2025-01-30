@@ -16,3 +16,11 @@ Sudo apt update && sudo apt install sliver
 -where multiplayer is default running
 
 -server is running on port 31337 with protocol tcp
+
+## create a profile
+![{C0190708-E24E-47D5-823B-F59418859750}](https://github.com/user-attachments/assets/799ae1d0-09a7-47d5-9971-870f69017b36)
+
+-operators are the ones who connect to sliver
+
+## import operator profile
+![{20A44254-F041-4F23-BD6E-2E20536B123A}](https://github.com/user-attachments/assets/46f2192d-b460-4d90-a06e-75062cc78fb9)
