@@ -87,5 +87,8 @@ connection established
 
 ## Detection with sysmon
 
+![image](https://github.com/user-attachments/assets/5768b7f6-a09d-4901-b474-e2afe57e6081)
+
+![{0DCF0B73-1A7F-40CE-9FBA-16A9F9BEFD5D}](https://github.com/user-attachments/assets/46ea65a9-a52b-4479-a75f-62abe6d03e5d)
 
 
