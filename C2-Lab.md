@@ -62,6 +62,11 @@ connection established
 ![image](https://github.com/user-attachments/assets/003bf624-9dcd-46fc-b16e-eb781a7b690f)
 ![{2E0AC9E4-9EC1-4FA5-AC52-7FA283297716}](https://github.com/user-attachments/assets/f7b0fb24-a272-4734-b67c-2399ed7565b1)
 
+## PPID Spoofing
+- We want a defender to see our implant as a normal process
+
+- 
+![{DF3A1912-B640-47A2-975D-A03E8C740AA2}](https://github.com/user-attachments/assets/b96b3bf4-5709-41a7-9e02-f8bc2f284a8d)
 
 
 
