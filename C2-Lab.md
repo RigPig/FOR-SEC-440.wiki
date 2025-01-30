@@ -31,6 +31,7 @@ Sudo apt update && sudo apt install sliver
 - Listening on 192.168.x.x, our target is a specific windows amd64 spec
 
 ![{1B21DF13-AFDC-4092-B60A-AF485D547F33}](https://github.com/user-attachments/assets/bb70bb25-c89e-405a-85ad-af771efa8a1e)
+
 -randomizing the traffic with `--seconds --jitter`
 
 
