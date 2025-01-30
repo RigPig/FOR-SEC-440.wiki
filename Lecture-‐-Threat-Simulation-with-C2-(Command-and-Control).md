@@ -24,6 +24,9 @@ C2 - Designed to provide post-exploitation, maintaining access, evasion
 
 - Authentication between the attackers server and the victim client Example: Only the attacker server can access the backdoor of the victim with their TLS authentication
 
+![{E315E027-8B38-4057-BB9C-53EA54E53FA7}](https://github.com/user-attachments/assets/ce0ccf6a-d412-4592-8cf0-56d36b2a9042)
+
+
 **Implants & injections: Executables, Shellcode, Service, Shared library/DLL**
 
 
