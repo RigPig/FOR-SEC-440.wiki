@@ -141,10 +141,16 @@ Deliverable 5.2# - Are you annoyed with the amount of events procexp64.exe is be
 
 Deliverable 6.2# - Submit proof that you are showing OneDrive.exe being launched from svchost.exe (the process you migrated to).
 
-![{9B8D0EBD-8387-439D-9627-61F443757F49}](https://github.com/user-attachments/assets/06bfa906-7688-404b-a64c-3d1331d28ab2)
+- we can see its execution from kali POV, followed by the spawn in sysinternals
+
+![{2DD7D5B9-1539-464A-81A4-989D564184B4}](https://github.com/user-attachments/assets/c4fce024-00db-46da-bf1c-0df4761dd763)
 
 ![image](https://github.com/user-attachments/assets/9462afe1-16f7-4674-a9a1-072ce79dc76c)
 
+
+Deliverable 6.3# - Find a svchost.exe process that is running in session -1 and try to migrate to that. Were you able to successfully migrate to that process? Explain why.
+
+--1
 
 
 
