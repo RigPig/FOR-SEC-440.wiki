@@ -150,9 +150,11 @@ Deliverable 6.2# - Submit proof that you are showing OneDrive.exe being launched
 
 Deliverable 6.3# - Find a svchost.exe process that is running in session -1 and try to migrate to that. Were you able to successfully migrate to that process? Explain why.
 
---1
+* -1 means the session is disconnected or nonexistent. On the other hand it may exist, but the current user does not have the permissions to access it. In the screenshots below, we can see my attempt and subsequent denial of access.
 
+![{12A94618-6E65-4B03-9EB0-ECA688E01D6C}](https://github.com/user-attachments/assets/462802a2-4395-405d-ad5e-d8bb9132a6a6)
 
+![{12A94618-6E65-4B03-9EB0-ECA688E01D6C}](https://github.com/user-attachments/assets/36e40f87-377b-49c6-81bc-c01e7c3c4761)
 
 
 
