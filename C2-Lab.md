@@ -129,6 +129,21 @@ Deliverable 5.2# - Are you annoyed with the amount of events procexp64.exe is be
 
 ![{156507E5-C4A0-4095-ABC8-C0D7B6FDED2D}](https://github.com/user-attachments/assets/b170aad9-c93b-4901-ab6e-0d8b2d7470af)
 
+## Session migration
+
+-In the screenshot below, I use the PID for an svchost.exe process as the target to migrate my session implant to.
+
+![{3333F1B7-2A8E-42FF-B4FA-4A191A4D7653}](https://github.com/user-attachments/assets/ada0ceb6-7a33-4199-bf0c-ca7f9020b131)
+
+-In sysmon, we can see our implant targeting 1972.
+
+![image](https://github.com/user-attachments/assets/42bcd416-7864-4598-910b-6eb9ad3fabb3)
+
+Deliverable 6.2# - Submit proof that you are showing OneDrive.exe being launched from svchost.exe (the process you migrated to).
+
+![{9B8D0EBD-8387-439D-9627-61F443757F49}](https://github.com/user-attachments/assets/06bfa906-7688-404b-a64c-3d1331d28ab2)
+
+![image](https://github.com/user-attachments/assets/9462afe1-16f7-4674-a9a1-072ce79dc76c)
 
 
 
