@@ -99,6 +99,13 @@ Deliverable 4.2# - You are required to repeat the process and spoof notepad.exe 
 
 ![{3A322BC7-DDB5-4E0E-971C-1880369EF5CB}](https://github.com/user-attachments/assets/50d6ccc6-ce58-44b5-98e8-2f5656228ea8)
 
+- Opening up sysmon logs, we can see the event.
+
+![image](https://github.com/user-attachments/assets/3e7a3233-288d-4932-bcbb-2827d451a0a8)
+
+
+
+
 
 
 
