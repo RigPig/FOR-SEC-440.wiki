@@ -123,6 +123,11 @@ Deliverable 5.2# - Are you annoyed with the amount of events procexp64.exe is be
 
 ![{4043B3B1-D94F-4BD0-A7C5-AA1D4F2F4C1C}](https://github.com/user-attachments/assets/5547d5eb-5c73-40f7-8de8-3de94c5b74ca)
 
+-update the config file `.\Sysmon64.exe -c .\sysmonconfig.xml` and reset the logs `wevtutil cl Microsoft-Windows-Sysmon/Operational`
+
+- I am now getting a far less amount of logs. About 8 in 2 minutes. Before, I would reset the logs and immediately have 200.
+
+![{156507E5-C4A0-4095-ABC8-C0D7B6FDED2D}](https://github.com/user-attachments/assets/b170aad9-c93b-4901-ab6e-0d8b2d7470af)
 
 
 
