@@ -103,6 +103,19 @@ Deliverable 4.2# - You are required to repeat the process and spoof notepad.exe 
 
 ![image](https://github.com/user-attachments/assets/3e7a3233-288d-4932-bcbb-2827d451a0a8)
 
+Deliverable 5.1# - Submit proof that you are now able to see Command Line Parameters.
+
+- We need to make some group policy changes and enable logging of process creation events
+
+`auditpol /set /subcategory:"Process Creation" /success:enable /failure:enable`
+
+`reg add "HKLM\Software\Microsoft\Windows\CurrentVersion\Policies\System\Audit" /v ProcessCreationIncludeCmdLine_Enabled /t REG_DWORD /d 1 /f`
+
+-Lets test the logging out now with a simple cmd.exe command `cmd.exe /c "echo Hello, PPID Spoofing Test"`
+
+-We can see the security log event
+
+![image](https://github.com/user-attachments/assets/1a8bb180-5f32-42cf-819a-61dc5ee28694)
 
 
 
