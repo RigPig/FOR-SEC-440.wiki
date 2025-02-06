@@ -87,5 +87,12 @@ connection established
 
 Deliverable 4.2# - You are required to repeat the process and spoof notepad.exe to run out of svchost.exe. You will need to make sure that your Sysmon configuration file is logging this and then provide proof that shows notepad.exe has svchost.exe as a parent.
 
+- Below we can see the execution of notepad.exe through the process of svchost.exe. Note the process ID of svchost is 2140.
+
+![image](https://github.com/user-attachments/assets/ae78f09c-9127-4d60-9858-c7955e3c257d)
+
+- If we go to sysinterals process explorer, we can see notepad spawned from svchost
+
+![image](https://github.com/user-attachments/assets/d6f1453f-02ec-4e03-8113-117c43205608)
 
 
