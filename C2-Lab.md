@@ -117,6 +117,14 @@ Deliverable 5.1# - Submit proof that you are now able to see Command Line Parame
 
 ![image](https://github.com/user-attachments/assets/1a8bb180-5f32-42cf-819a-61dc5ee28694)
 
+Deliverable 5.2# - Are you annoyed with the amount of events procexp64.exe is being generated and logged by Sysmon? I’m sure you are! So go ahead and exclude this program and show proof for both it being excluded and also it no longer being in Sysmon’s results. The only hint I’ll give you is “Event ID 10 (ProcessAccess)”.
+
+-In this line of the config file, we are excluding events with ID 10 if the source image comes from procexp64.exe
+
+![{4043B3B1-D94F-4BD0-A7C5-AA1D4F2F4C1C}](https://github.com/user-attachments/assets/5547d5eb-5c73-40f7-8de8-3de94c5b74ca)
+
+
+
 
 
 
