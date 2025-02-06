@@ -91,9 +91,14 @@ Deliverable 4.2# - You are required to repeat the process and spoof notepad.exe 
 
 ![image](https://github.com/user-attachments/assets/ae78f09c-9127-4d60-9858-c7955e3c257d)
 
-- If we go to sysinterals process explorer, we can see notepad spawned from svchost
+- If we go to sysinterals process explorer, we can see notepad spawned from svchost. Lets go deeper with sysmon.
 
 ![image](https://github.com/user-attachments/assets/d6f1453f-02ec-4e03-8113-117c43205608)
+
+- In the sysmon config file, we can add a line to log whenever notepad.exe is spawned by svchost.exe. Observe below:
+
+![{3A322BC7-DDB5-4E0E-971C-1880369EF5CB}](https://github.com/user-attachments/assets/50d6ccc6-ce58-44b5-98e8-2f5656228ea8)
+
 
 
 
