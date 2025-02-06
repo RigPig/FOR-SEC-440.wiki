@@ -156,6 +156,8 @@ Deliverable 6.3# - Find a svchost.exe process that is running in session -1 and 
 
 ![{12A94618-6E65-4B03-9EB0-ECA688E01D6C}](https://github.com/user-attachments/assets/36e40f87-377b-49c6-81bc-c01e7c3c4761)
 
+## Reflection
 
+I have never taken this deep of a dive into a red team / blue team concept before so this was incredibly interesting to utilize and learn. In fact, I have only taken a few 100 level forensics courses before this. The shifting perspectives from getting access via kali and the logs of them via the domain controller allowed for a good holistic understanding of the c2 operator and compromised target, making it palatable for learning and understanding. My thoughts were provoked by the migration of the session implant - the real time evasion / detection is interesting and deserves a deeper dive. I was also intrigued by the multiplayer mode of sliver. The use of multi-operator collaboration of C2's allows for many things to be happening at once. 
 
 
