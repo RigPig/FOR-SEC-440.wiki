@@ -38,7 +38,7 @@ _I run RemoteDLL.exe to simulate the attack_
 
 ![{8751E9CD-579A-4EDA-9C93-C90554C3F0A5}](https://github.com/user-attachments/assets/748b6bf2-ba8e-4bcd-818e-4c870fe0f3d9)
 
-- I want to note something interesting here in an event ID 1 log relating to the DLL injection,T1204: User Execution (MITRE ATT&CK Technique)[https://attack.mitre.org/techniques/T1204/]
+- I want to note something interesting here in an event ID 1 log relating to the DLL injection,T1204: User Execution [MITRE ATT&CK Technique](https://attack.mitre.org/techniques/T1204/)
 
 ![image](https://github.com/user-attachments/assets/ad704421-fa52-4824-b498-ba20c02633d4)
 
