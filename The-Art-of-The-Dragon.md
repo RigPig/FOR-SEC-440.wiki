@@ -6,5 +6,13 @@ Throughout the lab, I will use powerful forensic and threat-hunting tools such a
 
 # Setup
 
-- On my kali device, I serve the [injection tools](https://github.com/binaryz0ne/440/blob/main/InjectionTools.7z)
+- On my kali device, I serve the [injection tools](https://github.com/binaryz0ne/440/blob/main/InjectionTools.7z) to my windows device
+
+- Also sysinternals and systeminformer, and 7zip
+
 ![image](https://github.com/user-attachments/assets/5c3632cf-da02-4ab0-bf5a-13881d71e433)
+
+- edit the windows host file to simulate attacker infrastructure
+
+![image](https://github.com/user-attachments/assets/3918cc71-aaf8-433e-afe9-a9f1de48d8e5)
+
