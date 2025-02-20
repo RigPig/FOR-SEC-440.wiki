@@ -6,5 +6,5 @@ Throughout the lab, I will use powerful forensic and threat-hunting tools such a
 
 # Setup
 
-- On my kali device, I serve the (injection tools)[https://github.com/binaryz0ne/440/blob/main/InjectionTools.7z]
+- On my kali device, I serve the [injection tools](https://github.com/binaryz0ne/440/blob/main/InjectionTools.7z)
 ![image](https://github.com/user-attachments/assets/5c3632cf-da02-4ab0-bf5a-13881d71e433)
