@@ -6,9 +6,9 @@ Throughout the lab, I will use powerful forensic and threat-hunting tools such a
 
 # Setup
 
-- On my kali device, I serve the [injection tools](https://github.com/binaryz0ne/440/blob/main/InjectionTools.7z) to my windows device
+- On my kali device, I broadcast the [injection tools](https://github.com/binaryz0ne/440/blob/main/InjectionTools.7z) to all who will listen
 
-- Also sysinternals and systeminformer, and 7zip
+![{C8261141-9E73-47DB-89AC-EF9DC2A18FCE}](https://github.com/user-attachments/assets/75b4eb95-efcf-4078-aa09-67ec480e7aae)
 
 ![image](https://github.com/user-attachments/assets/5c3632cf-da02-4ab0-bf5a-13881d71e433)
 
