@@ -42,6 +42,11 @@ _I run RemoteDLL.exe to simulate the attack_
 
 ![image](https://github.com/user-attachments/assets/ad704421-fa52-4824-b498-ba20c02633d4)
 
+![image](https://github.com/user-attachments/assets/c10f4d32-9eb3-45d9-9030-bcfd3e0a8351)
+
+- I want to note the process of manual log correlation to detect what running the "RemoteDLL.exe" did. The event ID 8 log shows that the .exe targeted explorer.exe, and after adding a sysmon rule into its config file to detect DLLs under rule 11, a rule 11 log shows that a dll "usercreds.dll" was injected into explorer.exe by RemoteDLL.exe.
+
+
 
 
 
