@@ -10,9 +10,7 @@ Throughout the lab, I will use powerful forensic and threat-hunting tools such a
 
 ![{C8261141-9E73-47DB-89AC-EF9DC2A18FCE}](https://github.com/user-attachments/assets/75b4eb95-efcf-4078-aa09-67ec480e7aae)
 
-![image](https://github.com/user-attachments/assets/5c3632cf-da02-4ab0-bf5a-13881d71e433)
-
-- edit the windows host file to simulate attacker infrastructure
+- edit the windows host file so it can communicate with my kali attacker
 
 ![image](https://github.com/user-attachments/assets/3918cc71-aaf8-433e-afe9-a9f1de48d8e5)
 
