@@ -16,3 +16,8 @@ Throughout the lab, I will use powerful forensic and threat-hunting tools such a
 
 ![image](https://github.com/user-attachments/assets/3918cc71-aaf8-433e-afe9-a9f1de48d8e5)
 
+# DLL Injection Investigation
+
+
+
+
