@@ -18,6 +18,14 @@ Throughout the lab, I will use powerful forensic and threat-hunting tools such a
 
 # DLL Injection Investigation
 
+> A malicious script downloads a DLL from an attacker’s server and injects it into an unknown process. You need to determine:
+> The location of the downloaded DLL.
+> Which process it was injected into.
+> The keywords found inside the injected DLL.
+> How to remove the injected DLL.
+
+
+
 
 
 
