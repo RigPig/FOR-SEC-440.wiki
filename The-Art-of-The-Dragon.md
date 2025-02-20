@@ -28,6 +28,17 @@ Throughout the lab, I will use powerful forensic and threat-hunting tools such a
 
 > How to remove the injected DLL.
 
+_I run RemoteDLL.exe to simulate the attack_
+
+- I run RemoteDLL.exe to simulate the attack, and we can see under event ID 8 that the DLL is targeting explorer.exe. 
+
+- RemoteDLL.exe created a remote thread inside explorer.exe.
+
+-  It seems the function “LoadLibraryA” is responsible for loading the malicious DLL.
+
+![{8751E9CD-579A-4EDA-9C93-C90554C3F0A5}](https://github.com/user-attachments/assets/748b6bf2-ba8e-4bcd-818e-4c870fe0f3d9)
+
+
 
 
 
