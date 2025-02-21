@@ -14,7 +14,7 @@ Throughout the lab, I will use powerful forensic and threat-hunting tools such a
 
 ![image](https://github.com/user-attachments/assets/3918cc71-aaf8-433e-afe9-a9f1de48d8e5)
 
-# DLL Injection Investigation
+# DLL Injection
 
 > A malicious script downloads a DLL from an attacker’s server and injects it into an unknown process. You need to determine:
 
@@ -40,12 +40,47 @@ _I run RemoteDLL.exe to simulate the attack_
 
 ![image](https://github.com/user-attachments/assets/ad704421-fa52-4824-b498-ba20c02633d4)
 
-## The investigation
+# The investigation
+**Sysmon**
+
 ![{0121FE8B-A248-4F6B-896B-283EF12E91FA}](https://github.com/user-attachments/assets/8dbf2609-581d-47da-87fe-c6029fd51a09)
 
 ![image](https://github.com/user-attachments/assets/c10f4d32-9eb3-45d9-9030-bcfd3e0a8351)
 
-- I want to note the process of manual log correlation to detect what running the "RemoteDLL.exe" did. The event ID 8 log shows that the .exe targeted explorer.exe, and after adding a sysmon rule into its config file to detect DLLs under rule 11, a rule 11 log shows that a dll "usercreds.dll" was injected into explorer.exe by RemoteDLL.exe.
+![image](https://github.com/user-attachments/assets/859ebfd4-eed7-42bd-8980-a1dbec864e95)
+
+![image](https://github.com/user-attachments/assets/885252d7-d3b4-42d3-9ebe-8a363b8c3983)
+
+- I want to note the process of manual log correlation. Event ID 11 shows a file "usercreds.dll" was created by RemoteDLL.exe. Event ID 8 shows that RemoteDLL.exe targeted explorer.exe to call on KERNEL32.DLL with the "LoadLibraryA" function. We can infer that the usercreds.dll was what LoadLibrary grabbed. 
+
+**Process Explorer**
+
+> Open Process Explorer (procexp.exe).
+
+> Locate the infected process.
+
+> Press Ctrl+D to open the Lower Pane and list loaded DLLs.
+
+> Find the suspicious DLL.
+
+![image](https://github.com/user-attachments/assets/48fbcbb5-cbf8-4602-8286-9bbe036a6c9f)
+
+# Process Injection (Sliver C2 Client)
+
+> A downloader (SliverC2Downloader.exe) retrieves and executes a Sliver C2 client 
+(runme.exe). You need to:
+
+> Identify the origin of runme.exe.
+
+> Find how it was executed.
+
+> Make a copy of your implant.exe, name it runme.exe and make sure it is hosted by your Python web server.
+
+- Renamed the sliver implant I made last week to runme.exe, since thats what the .exe on my victim calls on
+
+![image](https://github.com/user-attachments/assets/610091d9-eb7f-4065-8afd-e1e7447b0ed1)
+
+
 
 
 
