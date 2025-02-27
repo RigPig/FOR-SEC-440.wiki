@@ -27,9 +27,19 @@
 
 ![image](https://github.com/user-attachments/assets/5858a7a7-2410-41a8-b8a3-860f04d86458)
 
-- Execute the named pipe
+- victim (dc02) runs `NamedPipe.exe` and waits for connections
 
-![image](https://github.com/user-attachments/assets/0d3fa5a8-6315-44c0-ba9c-74b1aad5784a)
+![image](https://github.com/user-attachments/assets/39c60eaa-d4c8-4801-9f4b-4388a4c3cf1c)
+
+- Attacker (dc01) uses `NamedPipesClient.exe` to connect to the listening pipe of our victim
+
+- and run this command to show usage
+
+![image](https://github.com/user-attachments/assets/96d55561-2af1-4bec-b39e-2ebc54fdb7ac)
+
+- We can see the output on my victim
+
+![image](https://github.com/user-attachments/assets/c44f2104-09f0-43db-991e-404812074723)
 
 
 
