@@ -23,10 +23,13 @@
 
 ![image](https://github.com/user-attachments/assets/884da10f-cbfe-4e1f-9867-b05bd2e9c54c)
 
-- we can see the 2 files I remotely downloaded via my c2 on my victim
+- we can see the 2 files I remotely downloaded via my c2 on my victim (went back and downloaded them to my attacker)
 
 ![image](https://github.com/user-attachments/assets/5858a7a7-2410-41a8-b8a3-860f04d86458)
 
+- Execute the named pipe
+
+![image](https://github.com/user-attachments/assets/0d3fa5a8-6315-44c0-ba9c-74b1aad5784a)
 
 
 
