@@ -8,3 +8,8 @@
 
 ![image](https://github.com/user-attachments/assets/8938beaf-dc50-415d-8bc6-7aae04cdbd26)
 
+# Simulating Named Pipe Remote Execution
+
+** Sliver C2 **
+- rem
+
